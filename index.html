@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdalla Mostafa | Front-End Developer</title>
+<meta name="description" content="Portfolio of Abdalla Mostafa, a 20-year-old computer science student and front-end developer working with HTML, CSS and JavaScript.">
+<meta name="theme-color" content="#0b0d12">
+<style>
+:root{--bg:#0b0d12;--panel:#12151c;--line:#232834;--text:#e8eaf0;--muted:#8d94a5;--accent:#8ab4ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(11,13,18,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:700;letter-spacing:.3px}
+nav ul{display:flex;gap:28px;list-style:none}
+nav ul a{color:var(--muted);font-size:.95rem;transition:color .2s}
+nav ul a:hover{color:var(--text)}
+.hero{padding:90px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;color:var(--accent);font-size:.85rem;border:1px solid var(--line);padding:4px 12px;border-radius:99px;margin-bottom:20px}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;letter-spacing:-1px;margin-bottom:18px}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:520px;margin-bottom:30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid var(--line);transition:background .2s,border-color .2s}
+.btn.primary{background:var(--text);color:var(--bg);border-color:var(--text)}
+.btn.primary:hover{background:#fff}
+.btn:not(.primary):hover{background:var(--panel);border-color:#323949}
+.photo{position:relative;aspect-ratio:1/1;max-width:340px;justify-self:center;width:100%;border-radius:24px;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;position:relative;z-index:1}
+.photo .initials{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem;font-weight:700;color:#3a4152}
+section{padding:70px 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;letter-spacing:-.5px;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#343b4d;transform:translateY(-2px)}
+.card h3{font-size:1.1rem;margin-bottom:8px}
+.card p,.card li{color:var(--muted);font-size:.95rem}
+.card .meta{color:var(--accent);font-size:.8rem;margin-bottom:10px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{font-size:.8rem;border:1px solid var(--line);color:var(--text);padding:3px 11px;border-radius:99px}
+.skill{margin-bottom:16px}
+.skill .row{display:flex;justify-content:space-between;font-size:.92rem;margin-bottom:6px}
+.skill .row span:last-child{color:var(--muted)}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:9px}
+.contact{text-align:center}
+.contact .mail{display:inline-block;font-size:clamp(1.1rem,3vw,1.6rem);font-weight:600;margin:10px 0 28px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.contact .mail:hover{border-color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.photo{order:-1;max-width:220px;justify-self:start}nav ul{gap:16px}.hero{padding-top:50px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top">Abdalla Mostafa</a>
+<ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<span class="tag">Open to opportunities</span>
+<h1>Hi, I'm Abdalla.<br>I build for the web.</h1>
+<p>A 20-year-old computer science student and front-end developer, writing clean HTML, CSS and JavaScript.</p>
+<div class="btns"><a class="btn primary" href="#projects">View projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<!-- To change the photo, replace photo.jpg in this repo (same file name). -->
+<div class="photo"><div class="initials">AM</div><img src="photo.jpg" alt="Portrait of Abdalla Mostafa" onerror="this.style.display='none'"></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+<h2>About</h2><p class="sub">A little background.</p>
+<div class="grid">
+<div class="card"><span class="meta">Name</span><h3>Abdalla Mostafa Gouda Mohamed</h3><p>20 years old, based in Egypt.</p></div>
+<div class="card"><span class="meta">Education</span><h3>Cairo Higher Institute for Engineering, Computer Science and Management</h3><p>Currently a student.</p></div>
+<div class="card"><span class="meta">Earlier schooling</span><h3>Al Muharraq Secondary School for Boys</h3><p>Graduated in Bahrain.</p></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2><p class="sub">Things I have built.</p>
+<div class="grid">
+<div class="card"><span class="meta">Web app</span><h3>Satr Bas</h3><p>An online storefront for selling courses, built from scratch with HTML, CSS and JavaScript. It has not been released publicly yet.</p>
+<div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+<div class="card"><span class="meta">Next</span><h3>More coming soon</h3><p>New projects will be added here as I finish and publish them on GitHub.</p></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2><p class="sub">What I work with.</p>
+<div class="grid">
+<div class="card">
+<div class="skill"><div class="row"><span>HTML</span><span>Advanced</span></div><div class="bar"><i style="width:92%"></i></div></div>
+<div class="skill"><div class="row"><span>CSS</span><span>Advanced</span></div><div class="bar"><i style="width:92%"></i></div></div>
+<div class="skill" style="margin:0"><div class="row"><span>JavaScript</span><span>Advanced</span></div><div class="bar"><i style="width:90%"></i></div></div>
+</div>
+<div class="card"><span class="meta">Languages</span><h3>English, B2</h3><p>Comfortable working and communicating in English. Arabic is my first language.</p></div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Contact</h2><p class="sub">Want to work together or just say hi?</p>
+<a class="mail" href="mailto:mostafaabdalla989@gmail.com">mostafaabdalla989@gmail.com</a>
+<div class="btns" style="justify-content:center"><a class="btn primary" href="mailto:mostafaabdalla989@gmail.com">Send an email</a><a class="btn" href="https://github.com/abdallamostafa989" target="_blank" rel="noopener">GitHub</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">&copy; <span id="y"></span> Abdalla Mostafa</div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
